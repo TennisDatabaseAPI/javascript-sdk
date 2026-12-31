@@ -1,0 +1,54 @@
+{
+  "name": "tennisdatabaseapi",
+  "version": "1.0.0",
+  "description": "JavaScript and TypeScript client for the Tennis Database API: tennis results since 1877, live scores, fixtures, rankings, Elo, statistics, point by point and draws.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "tennis",
+    "tennis api",
+    "tennis data",
+    "tennis live scores",
+    "tennis statistics",
+    "tennis rankings",
+    "atp",
+    "wta",
+    "grand slam",
+    "elo rating",
+    "sports api",
+    "sports data",
+    "api client",
+    "sdk",
+    "typescript"
+  ],
+  "homepage": "https://tennisdatabaseapi.com",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/TennisDatabaseAPI/javascript-sdk.git"
+  },
+  "bugs": {
+    "url": "https://github.com/TennisDatabaseAPI/javascript-sdk/issues"
+  },
+  "author": "Tennis Database API (https://tennisdatabaseapi.com)",
+  "license": "MIT",
+  "sideEffects": false
+}
